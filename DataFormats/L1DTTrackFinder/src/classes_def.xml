@@ -91,5 +91,6 @@
  <class name="edm::Wrapper<std::vector<io_v1::L1Phase2MuDTExtPhDigi> >" />
  <class name="edm::Wrapper<std::vector<io_v1::L1Phase2MuDTExtThDigi> >" />
  <class name="edm::Wrapper<std::vector<io_v1::L1Phase2MuDTExtPhiThetaPair> >" />
+ <class name="edm::Wrapper<std::vector<io_v1::L1Phase2MuDTShower> >" />
 
 </lcgdict>
